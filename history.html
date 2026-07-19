@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ККЗ Україна</title>
+    <style>
+        body {
+          margin: 0;
+          padding: 0;
+          background: linear-gradient(135deg, #111116 0%, #1a1a24 100%);
+          background-attachment: fixed;
+          color: white;
+          font-family: Arial, sans-serif;
+        }
+  
+        .Menuboard {
+          display: flex;
+          justify-content: space-evenly;
+          background-color: rgba(20, 20, 30, 0.85);
+          backdrop-filter: blur(10px);
+          padding: 0;
+          margin: 0;
+          width: 100%;
+          height: 6vh;
+          border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+  
+        ul, li {
+          list-style-type: none;
+          margin: 0;
+          padding: 0;
+        }
+  
+        .Menuboard > li {
+          position: relative;
+        }
+  
+        .Menuboard a {
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 2.2vh;
+  color: #e0e0e0;
+  
+  padding: 0 15px;
+  height: 6vh;
+  line-height: 6vh;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+        .Menuboard a:hover {
+          color: #00ffcc;
+          text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
+        }
+  
+        .dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #1a1a24;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  border-radius: 0 0 8px 8px;
+  z-index: 10;
+  min-width: 100%;
+  width: max-content;
+}
+
+        .dropdown-content a {
+          background-color: #1a1a24;
+          color: #b0b0b5;
+          border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+          font-size: 1.8vh;
+          font-weight: normal;
+        }
+  
+        .dropdown-content a:hover {
+          background-color: #252533;
+          color: #00ffcc;
+        }
+  
+        
+        .dropdown:hover .dropdown-content {
+          display: block;
+        }
+        .hero {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: left;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.hero-content h1 {
+  font-size: 6vh;
+  margin-bottom: 2vh;
+  color: white;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+.hero-content p {
+  font-size: 2.5vh;
+  color: #b0b0b5;
+  max-width: 600px;
+  margin: 0 auto 4vh auto;
+  line-height: 1.6;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 15px 40px;
+  font-size: 2.2vh;
+  font-weight: bold;
+  color: #111116;
+  background-color: #00ffcc;
+  text-decoration: none;
+  border-radius: 30px;
+  box-shadow: 0 4px 15px rgba(0, 255, 204, 0.4);
+  transition: all 0.3s ease;
+}
+
+.hero-image {
+    height: 80vh;
+}
+
+.hero-btn:hover {
+  background-color: white;
+  color: #111116;
+  box-shadow: 0 6px 25px rgba(255, 255, 255, 0.6);
+  transform: translateY(-3px);
+}
+body.light-theme {
+  background: linear-gradient(135deg, #f5f5f5 0%, #dfe6e9 100%);
+  color: #111116;
+}
+
+body.light-theme .Menuboard {
+  background-color: rgba(255, 255, 255, 0.85);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+body.light-theme .Menuboard a {
+  color: #222;
+}
+
+body.light-theme .Menuboard a:hover {
+  color: #008b72;
+}
+
+body.light-theme .dropdown-content,
+body.light-theme .dropdown-content a {
+  background-color: #ffffff;
+  color: #333;
+}
+
+body.light-theme .dropdown-content a:hover {
+  background-color: #f0f0f0;
+}
+
+body.light-theme .hero-content h1 {
+  color: #111116;
+  text-shadow: none;
+}
+
+body.light-theme .hero-content p {
+  color: #444;
+}
+
+body.light-theme .hero-btn {
+  color: white;
+  background-color: #008b72;
+}
+
+body.light-theme .hero-btn:hover {
+  background-color: #006d5a;
+}
+h1, p {
+    text-align: center;
+}
+      </style>
+</head>
+<body>
+  <div class="Menuboard">
+    <li class="dropdown">
+    <a href="#">Про нас &darr;</a>
+    <ul class="dropdown-content">
+      <a href="history.html">Історія</a>
+      <a href="workers.html">Працівники</a>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="rules.html">Правила ККЗ</a></li>
+        <li><a href="techrider.html">Технічний райдер</a></li>
+    </ul>
+</li>
+
+<li class="dropdown">
+    <a href="#">Соц.мережи &darr;</a>
+    <ul class="dropdown-content">
+        <li><a href="https://www.instagram.com/centr_molodi_kharkiv?igsh=NDF0OWN2emdvbG1m" target="_blank">Instagram</a></li>
+        <li><a href="https://www.facebook.com/share/1BdjjLSucT/" target="_blank">Facebook</a></li>
+    </ul>
+</li>
+
+<li class="dropdown">
+    <a href="#">Афіша &darr;</a>
+    <ul class="dropdown-content">
+      <li><a href="events.html">Усі події</a></li>
+      <li><a href="cinemas.html">Кінопокази</a></li>
+      <li><a href="foryoungpeople.html">Для молоді</a></li>
+      <li><a href="pastevents.html">Минулі заходи</a></li>
+    </ul>
+</li>
+
+    <a href="#" id="themeToggle">🌙</a>
+    </div>
+    <section class="hero">
+        <div class="hero-content">
+          <p>Кіноконцертна зала (ККЗ) «Україна» у Харкові — це видатна пам'ятка архітектури модернізму другого періоду, розташована в самому центрі міста у саду імені Тараса Шевченка. Вона стала символом новаторської радянської архітектури 1960-х років завдяки унікальній формі даху та передовим інженерним рішенням.</p>
+          <h1>Передісторія: Літній театр (1946–1947)</h1>
+          <p>У 1946–1947 роках тут звели відкритий Літній музичний театр на 1800 місць.</p>
+          <p>Проєкт створили архітектори Микола Ареф'єв, Єлизавета Любомілова та Ганна Маяк.</p>
+          <p>Унікальне акустичне обґрунтування «мушлі» сцени виконав видатний харківський зодчий Олександр Гінзбург. Майданчик мав шалену популярність, але працював лише в теплий сезон.</p>
+          <h1>Новаторський проєкт та будівництво (1958–1963)</h1>
+          <p>На зламі 1958–1959 років провели архітектурний конкурс. Переміг сміливий, футуристичний проєкт молодих харківських архітекторів Вадима Васильєва, Юрія Плаксієва, Володимира Рєусова та інженера Лева Фрідгана.</p>
+          <p>Головною фішкою будівлі стала сідлоподібна покрівля — вантова підвісна конструкція (архітектурна асиметрична схема), що трималася на залізобетонних арках. Це було перше подібне масштабне спорудження в СРСР.</p>
+          <p>На фронтоні будівлі запланували мозаїку. Авторка правої частини (жінка з лірою) Е. Роганова кинула роботу через невідповідність розчину. Архітектор Вадим Васильєв разом із командою лопатами зчистив незастиглий розчин, поїхав на смітник Харківського плиткового заводу, набрав бракованої плитки і власноруч виклав решту композиції із зображенням Держпрому та кінострічки.</p>
+          <p>Чиновники боялися приймати об'єкт, оскільки тонка підвісна покрівля здавалася їм ненадійною. Архітектори навантажували дах цеглою в півтора раза більше норми, аби довести міцність. Долю зали вирішив візит Першого секретаря ЦК КПУ Петра Шелеста у 1963 році. Споруда йому настільки сподобалася, що її проєкт згодом зробили типовим.</p>
+          <p>Урочисте відкриття ККЗ «Україна» відбулося 23 серпня 1963 року — на День визволення Харкова.</p>
+          <h1>Радянський період та статус пам'ятки</h1>
+          <p>Завдяки склінню фасаду кольоровим склом сонячні промені не заважали показу кіно вдень, а всередині влітку було прохолодно.</p>
+          <p>Зала на 1780 місць мала ідеальний нахил підлоги, що робило її найкращим кінотеатром міста. На відміну від інших старих кінотеатрів центру, тут усім глядачам було чудово видно екран.</p>
+          <p>У 1980 році будівлю офіційно взяли під охорону держави як пам'ятку архітектури та містобудування місцевого значення. Вона визнана наймолодшою пам'яткою архітектури Харкова.</p>
+          <h1>Велика реконструкція (2019–2021)</h1>
+          <p>Повністю перекрили покрівлю, відновили автентичний вигляд фасаду зі скляними елементами та дбайливо відреставрували оригінальне мозаїчне панно.</p>
+          <p>Всередині залу встановили нові ергономічні крісла (з урахуванням високих сходинок амфітеатру) та обладнали місця для людей з інвалідністю. Також кардинально покращили акустику, провівши кілька етапів комп'ютерних акустичних розрахунків.</p>
+          <p>Оновлений ККЗ «Україна» відкрили 12 серпня 2021 року.</p>
+        </div>
+        <div class="material">
+        <a href="https://www.youtube.com/watch?v=0WjJRJRAYVI" target="_blank">
+            <img src="https://kh.vgorode.ua/img/forall/u/1261/66/1219521913_0679-kkzukraine1966.jpg" alt="ККЗ Україна" width="175" height="350">
+        </a>
+        <a href="https://www.youtube.com/watch?v=eWYBehS-764" target="_blank">
+            <img src="https://moniacs.kh.ua/wp-content/uploads/2021/07/214253114_2865026723714653_3908578119163528949_n.jpg" alt="ККЗ Україна" width="175" height="350">
+        </a>
+        <a href="https://www.youtube.com/watch?v=YVYbB7oWzDw" target="_blank">
+            <img src="https://redpost.com.ua/content/documents/12356/1235575/thumb-big-420x305-8235.jpg" alt="ККЗ Україна" width="175" height="350">
+        </a>
+        <a href="https://www.instagram.com/kkz_ukraina/reel/DT5-TOSiL27/" target="_blank">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJMZQp5n837YAp_i7o2h0cQwnecG0HsrszGD4rgETOtB1VGJT_-xmd7Ts&s=10" alt="ККЗ Україна" width="175" height="350">
+        </a>
+    </div>
+</body>
+<script>
+  const themeToggle = document.getElementById("themeToggle");
+
+themeToggle.addEventListener("click", function(e) {
+    e.preventDefault();
+
+    document.body.classList.toggle("light-theme");
+
+    if (document.body.classList.contains("light-theme")) {
+        themeToggle.textContent = "☀️";
+    } else {
+        themeToggle.textContent = "🌙";
+    }
+});
+</script>
+</html>
