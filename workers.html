@@ -212,20 +212,43 @@ body.light-theme .hero-btn:hover {
     border-radius: 10px;
 }
 table {
-  display: flex;
-  justify-content: center;
-  border-spacing: 0px;
-    table-layout: fixed;
-    width: 100%;
-    height: 100%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 64vw; 
+  height: 36vh;
 }
-td {
-  border-radius: 0%;
+
+td, th {
   border: 1px solid white;
   font-family: 'Times New Roman', Times, serif;
   font-size: xx-large;
+  text-align: center;
+  vertical-align: middle;
   width: 10vw;
   height: 20vh;
+}
+
+@media (max-width: 768px) {
+  table {
+    width: 95vw;
+    height: auto;
+  }
+
+  td, th {
+    font-size: large;
+    width: auto;
+    height: auto;
+    padding: 10px 5px;
+  }
+}
+.table-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+table {
+  border-collapse: collapse;
+  width: 95vw;
 }
       </style>
 </head>
@@ -264,6 +287,7 @@ td {
 
     </div>
 
+    <div class="table-wrapper">
     <table>
       <tr>
         <td>Фото</td>
@@ -293,7 +317,7 @@ td {
         <td></td>
       </tr>
     </table>
-
+</div>
     </div>
     
 <script>
