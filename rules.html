@@ -88,13 +88,14 @@
         .dropdown:hover .dropdown-content {
           display: block;
         }
-.hero {
+        .hero {
   display: flex;
   justify-content: center;
+  flex-direction: column;
   align-items: center;
-  text-align: center;
-  height: 60vh;
-  padding: 0 20px;
+  text-align: left;
+  min-height: 100vh;
+  padding: 40px 20px;
 }
 
 .hero-content h1 {
@@ -112,7 +113,6 @@
   line-height: 1.6;
 }
 
-
 .hero-btn {
   display: inline-block;
   padding: 15px 40px;
@@ -126,6 +126,9 @@
   transition: all 0.3s ease;
 }
 
+.hero-image {
+    height: 80vh;
+}
 
 .hero-btn:hover {
   background-color: white;
@@ -178,17 +181,8 @@ body.light-theme .hero-btn {
 body.light-theme .hero-btn:hover {
   background-color: #006d5a;
 }
-.material {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-}
-.material img {
-    max-width: 100%;
-    height: auto;
-    margin: 20px 0;
-    border-radius: 10px;
+h1, p {
+    text-align: center;
 }
       </style>
 </head>
@@ -228,8 +222,15 @@ body.light-theme .hero-btn:hover {
     </div>
     <section class="hero">
       <div class="hero-content">
-        <h1>Інформація буде згодом</h1>
-        <p>Сайт лише на стадії розробки</p>
+        <h1>Безпека та повітряна тривога</h1>
+        <p>У разі оголошення сигналу «Повітряна тривога» захід призупиняється, а глядачі мають слідувати за вказівками персоналу до найближчого укриття (зокрема, станція метро «Університет» або підземні переходи поруч із садом ім. Т. Г. Шевченка);</p>
+          <p>Після відбою тривоги захід продовжується або переноситься згідно з рішенням організаторів (квитки залишаються дійсними)</p>
+        <h1>Вхід та огляд</h1>
+        <p>Вхід до зали відкривається за 45–60 хвилин до початку події;</p>
+      <p>Заборонено проносити зброю, вибухонебезпечні та легкозаймисті речовини, газові балончики, великогабаритні сумки, скляну тару та алкогольні напої</p>
+        <h1>Поведінка в залі</h1>
+        <p>Заборонено заходити до глядацької зали з їжею та напоями (окрім води у пластиковій пляшці);</p>
+      <p>Професійна фото- та відеозйомка дозволена лише за попередньою акредитацією від організаторів події</p>
       </div>
       </section>
       

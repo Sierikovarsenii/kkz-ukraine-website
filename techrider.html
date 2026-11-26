@@ -88,13 +88,14 @@
         .dropdown:hover .dropdown-content {
           display: block;
         }
-.hero {
+        .hero {
   display: flex;
   justify-content: center;
+  flex-direction: column;
   align-items: center;
-  text-align: center;
-  height: 60vh;
-  padding: 0 20px;
+  text-align: left;
+  min-height: 100vh;
+  padding: 40px 20px;
 }
 
 .hero-content h1 {
@@ -112,7 +113,6 @@
   line-height: 1.6;
 }
 
-
 .hero-btn {
   display: inline-block;
   padding: 15px 40px;
@@ -126,6 +126,9 @@
   transition: all 0.3s ease;
 }
 
+.hero-image {
+    height: 80vh;
+}
 
 .hero-btn:hover {
   background-color: white;
@@ -178,17 +181,8 @@ body.light-theme .hero-btn {
 body.light-theme .hero-btn:hover {
   background-color: #006d5a;
 }
-.material {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-}
-.material img {
-    max-width: 100%;
-    height: auto;
-    margin: 20px 0;
-    border-radius: 10px;
+h1, p {
+    text-align: center;
 }
       </style>
 </head>
@@ -228,8 +222,18 @@ body.light-theme .hero-btn:hover {
     </div>
     <section class="hero">
       <div class="hero-content">
-        <h1>Інформація буде згодом</h1>
-        <p>Сайт лише на стадії розробки</p>
+        <p>Загальна площа будівлі: 2 200 м²;</p>
+        <p>Площа глядацької зали: 1 500 м² (об'єм — 12 338 м³);</p>
+        <p>Унікальна сідлоподібна вантова конструкція стелі, розміром 90×48 м, забезпечує природну реверберацію та рівномірний звук у кожному секторі.</p>
+        <h1>Загальні параметри майданчика</h1>
+        <p>1 700+ посадкових місць;</p>
+        <p>Dелика концертна сцена, пристосована для музичних виступів, театральних вистав, стендапів та конференцій;</p>
+        <p>Обладнані гримерні кімнати, окремий службовий вхід, зона розвантаження декорацій та апаратури</p>
+        <h1>Світло та звук</h1>
+        <p>Базовий комплект сценічного освітлення та звукопідсилення: детальна специфікація пультів, мікрофонного парку та світлових приладів надається за запитом</p>
+        <h1>Контакти</h1>
+        <p>Телефон📞: (057) 705-08-21</p>
+        <p>Адреса📍: М. Харків, вул. Сумська, 35 (сад ім. Т. Г. Шевченка)</p>
       </div>
       </section>
       
