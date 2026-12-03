@@ -211,6 +211,21 @@ img {
     width: 85vw;
   }
 }
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 2s ease forwards;
+}
       </style>
 </head>
 <body>
@@ -252,11 +267,11 @@ img {
           <h1>ККЗ &laquo;Україна&raquo;</h1>
           <p>Головний майданчик твоїх емоцій у Харкові. Концерти, кінопокази та молодіжні заходи.</p>
           <div class="gallery">
-          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9A%D0%9A%D0%97_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%2C_%D1%81%D0%B0%D0%B4_%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%B0%2C_%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2%2C_28_%D1%87%D0%B5%D1%80%D0%B2%D0%BD%D1%8F_2020.jpg/1920px-%D0%9A%D0%9A%D0%97_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%2C_%D1%81%D0%B0%D0%B4_%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%B0%2C_%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2%2C_28_%D1%87%D0%B5%D1%80%D0%B2%D0%BD%D1%8F_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="Головне фото"></img>
+          <img class="fade-in" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9A%D0%9A%D0%97_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%2C_%D1%81%D0%B0%D0%B4_%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%B0%2C_%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2%2C_28_%D1%87%D0%B5%D1%80%D0%B2%D0%BD%D1%8F_2020.jpg/1920px-%D0%9A%D0%9A%D0%97_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%2C_%D1%81%D0%B0%D0%B4_%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%B0%2C_%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2%2C_28_%D1%87%D0%B5%D1%80%D0%B2%D0%BD%D1%8F_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="Головне фото"></img>
             </div>
-            <p>Телефон📞: (057) 705-08-21</p>
-            <p>Адреса📍: М. Харків, вул. Сумська, 35 (сад ім. Т. Г. Шевченка)</p>
-          <a href="events.html" class="hero-btn">Дивитись афішу</a>
+            <p class="fade-in">Телефон📞: (057) 705-08-21</p>
+            <p class="fade-in">Адреса📍: М. Харків, вул. Сумська, 35 (сад ім. Т. Г. Шевченка)</p>
+          <a href="events.html" class="hero-btn fade-in">Дивитись афішу</a>
         </div>
       </section>
 </body>

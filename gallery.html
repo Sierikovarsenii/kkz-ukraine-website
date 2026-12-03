@@ -209,6 +209,20 @@ img {
     width: 85vw;
   }
 }
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 2s ease forwards;
+}
       </style>
 </head>
 <body>
@@ -253,8 +267,8 @@ img {
         <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/089-09_%D0%A5%D0%B0%D1%80%D1%8C%D0%BA%D0%BE%D0%B2.jpg/1920px-089-09_%D0%A5%D0%B0%D1%80%D1%8C%D0%BA%D0%BE%D0%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="ККЗ Україна. 20 століття">
         <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Kharkov_1981_Kassy_kinoteatra_Ukraina.jpg/1280px-Kharkov_1981_Kassy_kinoteatra_Ukraina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="ККЗ Україна. 20 століття">
       </div>
-        <h1>XXI століття</h1>
-        <div class="gallery">
+        <h1 class="fade-in">XXI століття</h1>
+        <div class="gallery fade-in">
         <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Concert_Hall_Ukraine_Kharkiv_2021_-_01.jpg/1920px-Concert_Hall_Ukraine_Kharkiv_2021_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="ККЗ Україна. 21 століття">
         <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Concert_Hall_Ukraine_Kharkiv_2021_-_02.jpg/1920px-Concert_Hall_Ukraine_Kharkiv_2021_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="ККЗ Україна. 21 століття">
         <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Concert_Hall_Ukraine_Kharkiv_2021_-_03.jpg/1920px-Concert_Hall_Ukraine_Kharkiv_2021_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="ККЗ Україна. 21 століття">

@@ -209,6 +209,20 @@ img {
     width: 85vw;
   }
 }
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(-25px);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 2s ease forwards;
+}
       </style>
 </head>
 <body>
@@ -252,8 +266,8 @@ img {
           <a href="https://city.kharkiv.ua/" target="_blank"><img src="https://se.org.ua/showimg.php?url=/files/partners/kharkiv.png&w=350&h=350&wm=false&r=true" alt="Харківська Міська Рада"></a>
           <a href="https://www.instagram.com/ava.volunteer.kh/" target="_blank"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Mw3996kY7aLcPGDd7m8q7NIVXjcXXJZkWUdDlrtGbE5FfWLtNPqn774&s=10" alt="AVA"></a>
         </div>
-        <p>Харківська Міська Рада;</p>
-        <p>AVA(Active Volunteer Association of Kharkiv)</p>
+        <p class="fade-in">Харківська Міська Рада;</p>
+        <p class="fade-in">AVA(Active Volunteer Association of Kharkiv)</p>
       </div>
       </section>
     
