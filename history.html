@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ККЗ Україна</title>
     <style>
-        body {
+body {
           margin: 0;
           padding: 0;
           background: linear-gradient(135deg, #111116 0%, #1a1a24 100%);
@@ -184,6 +184,31 @@ body.light-theme .hero-btn:hover {
 h1, p {
     text-align: center;
 }
+
+img {
+  width: 20vw;
+  height: 40vh;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2vw;
+  margin-bottom: 50px;
+}
+
+@media (max-width: 900px) {
+  .gallery img {
+    width: 40vw;
+  }
+}
+
+@media (max-width: 500px) {
+  .gallery img {
+    width: 85vw;
+  }
+}
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -197,6 +222,89 @@ h1, p {
 
 .fade-in {
     animation: fadeIn 2s ease forwards;
+}
+
+.video-card {
+    position: relative;
+    width: 230px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 15px;
+    text-decoration: none;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.video-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.video-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent,
+        rgba(0,0,0,0.85)
+    );
+}
+
+.video-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,255,204,0.25);
+}
+
+.video-card:hover img {
+    transform: scale(1.1);
+}
+
+.video-info {
+    position: absolute;
+    bottom: 20px;
+    left: 15px;
+    right: 15px;
+    z-index: 2;
+    color: white;
+    text-align: center;
+}
+
+.play-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    background: red;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 23px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.video-card:hover .play-button {
+    transform: scale(1.2);
+}
+
+.video-info h3 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.video-info p {
+    font-size: 14px;
+    color: #00ffcc;
+    margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+    .video-card {
+        width: 80%;
+        height: 280px;
+    }
 }
       </style>
 </head>
@@ -257,18 +365,34 @@ h1, p {
           <p>Оновлений ККЗ «Україна» відкрили 12 серпня 2021 року.</p>
         </div>
         </div>
-        <div class="material">
-        <a href="https://www.youtube.com/watch?v=0WjJRJRAYVI" target="_blank">
+        <div class="material gallery">
+        <a href="https://www.youtube.com/watch?v=0WjJRJRAYVI" target="_blank" rel="noopener noreferrer" class="video-card">
             <img src="https://kh.vgorode.ua/img/forall/u/1261/66/1219521913_0679-kkzukraine1966.jpg" alt="ККЗ Україна" width="175" height="350">
+            <div class="video-info">
+              <span class="play-button">▶</span>
+              <h3>Самые интересные здания Харькова: ККЗ "Украина"</h3>
+          </div>
         </a>
-        <a href="https://www.youtube.com/watch?v=eWYBehS-764" target="_blank">
+        <a href="https://www.youtube.com/watch?v=eWYBehS-764" target="_blank" rel="noopener noreferrer" class="video-card">
             <img src="https://moniacs.kh.ua/wp-content/uploads/2021/07/214253114_2865026723714653_3908578119163528949_n.jpg" alt="ККЗ Україна" width="175" height="350">
+            <div class="video-info">
+              <span class="play-button">▶</span>
+              <h3>Харьков 2021.История киноконцертного зала "Украина"The history of the cinemaand concert hall Ukraine</h3>
+          </div>
         </a>
-        <a href="https://www.youtube.com/watch?v=YVYbB7oWzDw" target="_blank">
+        <a href="https://www.youtube.com/watch?v=YVYbB7oWzDw" target="_blank" rel="noopener noreferrer" class="video-card">
             <img src="https://redpost.com.ua/content/documents/12356/1235575/thumb-big-420x305-8235.jpg" alt="ККЗ Україна" width="175" height="350">
+            <div class="video-info">
+              <span class="play-button">▶</span>
+              <h3>ККЗ "Украина" предстал перед харьковчанами в первозданном виде</h3>
+          </div>
         </a>
-        <a href="https://www.instagram.com/kkz_ukraina/reel/DT5-TOSiL27/" target="_blank">
+        <a href="https://www.instagram.com/kkz_ukraina/reel/DT5-TOSiL27/" target="_blank" rel="noopener noreferrer" class="video-card">
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJMZQp5n837YAp_i7o2h0cQwnecG0HsrszGD4rgETOtB1VGJT_-xmd7Ts&s=10" alt="ККЗ Україна" width="175" height="350">
+            <div class="video-info">
+              <span class="play-button">▶</span>
+              <h3>Історія ККЗ "України" 1980 рік</h3>
+          </div>
         </a>
     </div>
 </body>
