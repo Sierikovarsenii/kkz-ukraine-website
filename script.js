@@ -13,27 +13,23 @@ const themeToggle = document.getElementById("themeToggle");
   });
 
 
-// =================================
-// ПЕРЕГЛЯД ФОТОГРАФІЙ (LIGHTBOX)
-// =================================
-
 document.addEventListener("DOMContentLoaded", function () {
 
     const gallery = document.getElementById("photoGallery");
 
     if (!gallery) return;
 
-    // Створюємо вікно перегляду
+    
     const lightbox = document.createElement("div");
     lightbox.classList.add("lightbox");
 
-    // Кнопка закриття
+    
     const closeButton = document.createElement("button");
     closeButton.classList.add("lightbox-close");
     closeButton.innerHTML = "&times;";
     closeButton.setAttribute("aria-label", "Закрити перегляд");
 
-    // Збільшена фотографія
+    
     const enlargedImage = document.createElement("img");
     enlargedImage.alt = "";
 
@@ -42,7 +38,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     document.body.appendChild(lightbox);
 
-    // Відкриття фотографії
+    
     gallery.addEventListener("click", function (event) {
 
         if (event.target.tagName !== "IMG") return;
@@ -54,14 +50,14 @@ document.addEventListener("DOMContentLoaded", function () {
         document.body.style.overflow = "hidden";
     });
 
-    // Закриття фотографії
+    
     function closeLightbox() {
         lightbox.classList.remove("active");
         document.body.style.overflow = "";
         enlargedImage.src = "";
     }
 
-    // Кнопка закриття
+    
     closeButton.addEventListener("click", closeLightbox);
 
     // Натискання на затемнений фон
@@ -71,7 +67,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     });
 
-    // Закриття клавішею Esc
+    
     document.addEventListener("keydown", function (event) {
         if (event.key === "Escape" && lightbox.classList.contains("active")) {
             closeLightbox();
