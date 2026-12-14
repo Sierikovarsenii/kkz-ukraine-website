@@ -244,7 +244,7 @@ body.light-theme .hero-btn:hover {
 
 @media (max-width: 500px) {
     .gallery img {
-        width: 85vw;
+        width: 40vw;
     }
 
     .Menuboard a {
