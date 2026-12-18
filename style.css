@@ -165,6 +165,17 @@ p {
     height: 19vh;
     object-fit: cover;
     border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.gallery img.mainphoto {
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    max-height: 480px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
 
 .gallery img:hover {
