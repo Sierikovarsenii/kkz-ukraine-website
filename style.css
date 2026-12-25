@@ -1,5 +1,5 @@
 /* =========================================
-   1. БАЗОВІ НАЛАШТУВАННЯ
+   1. Standard settings
    ========================================= */
    * {
     box-sizing: border-box;
@@ -30,7 +30,7 @@ p {
 }
 
 /* =========================================
-   2. ШАПКА ТА НАВІГАЦІЯ (.Menuboard)
+   2. Head and navigation
    ========================================= */
    .Menuboard {
     display: flex;
@@ -70,7 +70,6 @@ p {
     text-shadow: none;
 }
 
-/* Блок із трьома логотипами в шапці */
 .Menuboard .header-logos {
     display: flex;
     align-items: center;
@@ -95,7 +94,6 @@ p {
     transform: scale(1.08);
 }
 
-/* Випадаючі меню */
 .dropdown {
     position: relative;
 }
@@ -137,7 +135,7 @@ p {
 }
 
 /* =========================================
-   3. ГОЛОВНА СЕКЦІЯ (.hero) ТА ГОЛОВНЕ ФОТО
+   3. main section hero
    ========================================= */
 .hero {
     display: flex;
@@ -199,7 +197,7 @@ p {
 }
 
 /* =========================================
-   4. ГАЛЕРЕЇ ФОТО ТА ВІДЕО
+   4. Gallery and video
    ========================================= */
 .gallery {
     display: flex;
@@ -222,7 +220,6 @@ p {
     transform: scale(1.03);
 }
 
-/* Велике головне фото на index.html */
 .gallery img.mainphoto {
     width: 100%;
     max-width: 780px;
@@ -242,7 +239,6 @@ p {
     object-fit: contain;
 }
 
-/* Картки YouTube-відео на сторінці історії */
 .material {
     width: 100%;
 }
@@ -326,7 +322,7 @@ body.light-theme .video-info h3 {
 }
 
 /* =========================================
-   5. КАРТКИ ЗАХОДІВ (.hero[data-year]) ТА КНОПКА «НАЗАД»
+   5. Event cards and years
    ========================================= */
 .hero[data-year] .hero-content {
     background-color: rgba(255, 255, 255, 0.05);
@@ -347,7 +343,6 @@ body.light-theme .video-info h3 {
     box-shadow: 0 12px 30px rgba(0, 255, 204, 0.18);
 }
 
-/* Кольорова підкладка під текст опису */
 .hero[data-year] .hero-content p {
     background-color: rgba(0, 255, 204, 0.06);
     border-left: 4px solid #00ffcc;
@@ -355,7 +350,6 @@ body.light-theme .video-info h3 {
     border-radius: 0 10px 10px 0;
 }
 
-/* Згорнутий стан картки у списку */
 .hero[data-year].compact-card .hero-content p {
     display: -webkit-box;
     -webkit-line-clamp: 2;
@@ -383,7 +377,6 @@ body.light-theme .video-info h3 {
     color: #00ffcc;
 }
 
-/* Кнопка повернення до списку заходів */
 .back-to-events-btn {
     display: inline-block;
     margin: 25px auto 5px;
@@ -405,7 +398,6 @@ body.light-theme .video-info h3 {
     box-shadow: 0 6px 20px rgba(255, 255, 255, 0.5);
 }
 
-/* Пагінація по роках */
 .pagination-controls {
     display: flex;
     justify-content: center;
@@ -446,7 +438,7 @@ body.light-theme .video-info h3 {
 }
 
 /* =========================================
-   6. ЛАЙТБОКС (ПЕРЕГЛЯД ФОТО НА ВЕСЬ ЕКРАН)
+   6. Full screen photo view
    ========================================= */
 .photo-gallery img {
     cursor: zoom-in;
@@ -536,7 +528,7 @@ body.light-theme .video-info h3 {
     .delay-3 { animation-delay: 0.6s; }
     .delay-4 { animation-delay: 0.8s; }
     /* =========================================
-    7. СВІТЛА ТЕМА (body.light-theme)
+    7. Light theme
     ========================================= */
     body.light-theme {
         background: linear-gradient(135deg, #f5f5f5 0%, #dfe6e9 100%);
@@ -621,7 +613,7 @@ body.light-theme .video-info h3 {
         color: #111116;
     }
     /* =========================================
-    8. АДАПТАЦІЯ ПІД МОБІЛЬНІ ТЕЛЕФОНИ ТА ПЛАНШЕТИ
+    8. Adaptation for various devices
     ========================================= */
     @media (max-width: 900px) {
     .gallery img {
@@ -698,7 +690,6 @@ body.light-theme .video-info h3 {
     font-size: 35px;
     }
     }
-    /* Рядок із гербом, заголовком по центру та логотипом справа (за макетом) */
 .hero-header-row {
     display: flex;
     justify-content: space-between;
@@ -742,7 +733,6 @@ body.light-theme .video-info h3 {
     transform: scale(1.05);
 }
 
-/* Адаптація для смартфонів */
 @media (max-width: 768px) {
     .hero-header-row {
         flex-wrap: wrap;
@@ -766,5 +756,107 @@ body.light-theme .video-info h3 {
     .side-logo {
         order: 2;
         height: 75px;
+    }
+}
+/* =========================================
+   9. Celebrities
+   ========================================= */
+   .stars-section-title {
+    margin: 40px 0 25px;
+    font-size: 3.2vh;
+    color: #00ffcc;
+    text-align: center;
+}
+
+body.light-theme .stars-section-title {
+    color: #008b72;
+}
+
+.stars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.star-card {
+    text-decoration: none;
+    color: inherit;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.star-card:hover {
+    border-color: #00ffcc;
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 255, 204, 0.18);
+}
+
+.star-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    background-color: rgba(0, 0, 0, 0.25);
+    padding: 8px;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.star-card:hover img {
+    transform: scale(1.05);
+}
+
+.star-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.star-info h3 {
+    margin: 0 0 10px;
+    font-size: 21px;
+    text-align: left;
+    color: #ffffff;
+}
+
+.star-info p {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.55;
+    color: #b0b0b5;
+}
+
+body.light-theme .star-card {
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(0, 139, 114, 0.25);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+body.light-theme .star-card:hover {
+    border-color: #008b72;
+    box-shadow: 0 12px 25px rgba(0, 139, 114, 0.18);
+}
+
+body.light-theme .star-info h3 {
+    color: #111116;
+}
+
+body.light-theme .star-info p {
+    color: #444444;
+}
+
+@media (max-width: 500px) {
+    .stars-grid {
+        grid-template-columns: 1fr;
+    }
+    .star-card img {
+        height: 210px;
     }
 }
